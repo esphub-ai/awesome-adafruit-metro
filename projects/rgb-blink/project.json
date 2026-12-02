@@ -1,7 +1,7 @@
 {
   "id": "62620221-aa54-4cd4-a891-d4f052cd7a93",
   "name": "Metro ESP32-S3 RGB Blink",
-  "description": "Blink the onboard NeoPixel on GPIO46 at low brightness.",
+  "description": "EspHub adaptation for Adafruit Metro ESP32-S3 based on espressif/esp-idf blink example (commit f5c3654a). Blink the onboard NeoPixel on GPIO46 at low brightness.",
   "boards": [
     "adafruit/metro-esp32-s3"
   ],
