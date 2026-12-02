@@ -12,7 +12,6 @@ EspHub projects and firmware examples for Adafruit Metro ESP32 series.
 
 | Slug | Name | Boards | EspHub Project ID |
 |---|---|---|---|
-| `rgb-blink` | Metro ESP32-S3 RGB Blink | `adafruit/metro-esp32-s3` | `62620221-aa54-4cd4-a891-d4f052cd7a93` |
 
 ## Local Validation & Build
 
